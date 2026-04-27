@@ -1,0 +1,78 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "es-MX": {
+          "summary": "Asistente inteligente con Claude AI",
+          "examplePhrases": [
+            "Alexa abrí asistente inteligente",
+            "preguntale qué es la fotosíntesis",
+            "decime cómo funciona internet"
+          ],
+          "name": "Asistente Inteligente",
+          "description": "Skill personal que responde preguntas usando Claude AI de Anthropic."
+        },
+        "es-ES": {
+          "summary": "Asistente inteligente con Claude AI",
+          "examplePhrases": [
+            "Alexa abre asistente inteligente",
+            "pregúntale qué es la fotosíntesis",
+            "dime cómo funciona internet"
+          ],
+          "name": "Asistente Inteligente",
+          "description": "Skill personal que responde preguntas usando Claude AI de Anthropic."
+        },
+        "es-US": {
+          "summary": "Asistente inteligente con Claude AI",
+          "examplePhrases": [
+            "Alexa abre asistente inteligente",
+            "pregúntale qué es la fotosíntesis",
+            "dime cómo funciona internet"
+          ],
+          "name": "Asistente Inteligente",
+          "description": "Skill personal que responde preguntas usando Claude AI de Anthropic."
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Skill personal de desarrollo.",
+      "category": "KNOWLEDGE_AND_TRIVIA",
+      "distributionCountries": [
+        "AR",
+        "MX",
+        "US",
+        "ES"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://alexa-claude-skill.fly.dev",
+          "sslCertificateType": "Wildcard"
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "locales": {
+        "es-MX": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        },
+        "es-ES": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        },
+        "es-US": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        }
+      },
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}

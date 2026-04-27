@@ -1,0 +1,103 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "asistente inteligente",
+      "intents": [
+        {
+          "name": "AskClaudeIntent",
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "preguntale {question}",
+            "quiero saber {question}",
+            "decime {question}",
+            "consultá {question}",
+            "explicame {question}",
+            "preguntá {question}",
+            "contame {question}",
+            "qué sabés de {question}",
+            "qué es {question}",
+            "cómo es {question}",
+            "por qué {question}",
+            "cuál es {question}",
+            "respondeme {question}",
+            "dale {question}",
+            "y {question}",
+            "pero {question}",
+            "entonces {question}",
+            "también {question}",
+            "a ver {question}",
+            "bueno {question}",
+            "ok {question}",
+            "si {question}",
+            "no {question}",
+            "y qué {question}",
+            "y cómo {question}",
+            "y por qué {question}",
+            "y cuál {question}",
+            "y cuándo {question}",
+            "y dónde {question}",
+            "ahora {question}",
+            "otra cosa {question}",
+            "che {question}",
+            "mirá {question}",
+            "sabés {question}",
+            "cómo {question}",
+            "cuándo {question}",
+            "dónde {question}",
+            "como {question}",
+            "cuando {question}",
+            "donde {question}",
+            "contame sobre {question}",
+            "contame de {question}",
+            "contame acerca de {question}"
+          ]
+        },
+        {
+          "name": "SendEmailIntent",
+          "slots": [],
+          "samples": [
+            "mandame por mail",
+            "mandame eso por mail",
+            "enviame por correo",
+            "enviame eso por correo",
+            "mandame la respuesta por mail",
+            "mandame la receta por mail",
+            "mandame eso",
+            "envialo por mail",
+            "mandalo por correo",
+            "quiero eso por mail",
+            "pasame eso por mail",
+            "mandamelo por mail",
+            "mandame lo por mail",
+            "enviamelo por mail",
+            "enviame lo por mail",
+            "por mail",
+            "mandamelo",
+            "enviamelo"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ]
+    }
+  }
+}
